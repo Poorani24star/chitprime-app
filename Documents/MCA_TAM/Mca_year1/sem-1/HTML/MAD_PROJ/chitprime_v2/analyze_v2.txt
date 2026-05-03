@@ -1,0 +1,11 @@
+Package open_file:macos references open_file_macos:macos as the default plugin, but the package does not exist, or is not a plugin package.
+Ask the maintainers of open_file to either avoid referencing a default implementation via `platforms: macos: default_package: open_file_macos` or create a plugin named open_file_macos.
+
+Package open_file:macos references open_file_macos:macos as the default plugin, but the package does not exist, or is not a plugin package.
+Ask the maintainers of open_file to either avoid referencing a default implementation via `platforms: macos: default_package: open_file_macos` or create a plugin named open_file_macos.
+
+Package open_file:macos references open_file_macos:macos as the default plugin, but the package does not exist, or is not a plugin package.
+Ask the maintainers of open_file to either avoid referencing a default implementation via `platforms: macos: default_package: open_file_macos` or create a plugin named open_file_macos.
+
+Analyzing chitprime_v2...                                       
+No issues found! (ran in 4.5s)

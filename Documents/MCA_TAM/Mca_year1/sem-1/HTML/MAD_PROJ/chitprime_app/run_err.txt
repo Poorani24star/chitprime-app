@@ -1,0 +1,162 @@
+Failed to decode advisories for archive from https://pub.dev.
+FormatException: advisoriesUpdated must be a String
+package:pub/src/source/hosted.dart 670               HostedSource._extractAdvisoryDetailsForPackage
+package:pub/src/source/hosted.dart 622               HostedSource._fetchAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 839               HostedSource._getAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 1120              HostedSource.getAdvisoriesForPackageVersion
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 425               SolveReport._reportPackage
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 221               SolveReport._reportChanges
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 76                SolveReport.show
+===== asynchronous gap ===========================
+package:pub/src/entrypoint.dart 642                  Entrypoint.acquireDependencies
+===== asynchronous gap ===========================
+package:pub/src/command/get.dart 79                  GetCommand.runProtected
+===== asynchronous gap ===========================
+dart:async/future_impl.dart 96                       _AsyncCompleter.complete
+===== asynchronous gap ===========================
+package:pub/src/command.dart 197                     PubCommand.run
+===== asynchronous gap ===========================
+package:args/command_runner.dart 236                 CommandRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 265                     DartdevRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 51                      runDartdev
+===== asynchronous gap ===========================
+C:\b\s\w\ir\x\w\sdk\pkg\dartdev\bin\dartdev.dart 13  main
+Failed to decode advisories for dio from https://pub.dev.
+FormatException: advisoriesUpdated must be a String
+package:pub/src/source/hosted.dart 670               HostedSource._extractAdvisoryDetailsForPackage
+package:pub/src/source/hosted.dart 622               HostedSource._fetchAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 839               HostedSource._getAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 1120              HostedSource.getAdvisoriesForPackageVersion
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 425               SolveReport._reportPackage
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 221               SolveReport._reportChanges
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 76                SolveReport.show
+===== asynchronous gap ===========================
+package:pub/src/entrypoint.dart 642                  Entrypoint.acquireDependencies
+===== asynchronous gap ===========================
+package:pub/src/command/get.dart 79                  GetCommand.runProtected
+===== asynchronous gap ===========================
+dart:async/future_impl.dart 96                       _AsyncCompleter.complete
+===== asynchronous gap ===========================
+package:pub/src/command.dart 197                     PubCommand.run
+===== asynchronous gap ===========================
+package:args/command_runner.dart 236                 CommandRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 265                     DartdevRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 51                      runDartdev
+===== asynchronous gap ===========================
+C:\b\s\w\ir\x\w\sdk\pkg\dartdev\bin\dartdev.dart 13  main
+Failed to decode advisories for http from https://pub.dev.
+FormatException: advisoriesUpdated must be a String
+package:pub/src/source/hosted.dart 670               HostedSource._extractAdvisoryDetailsForPackage
+package:pub/src/source/hosted.dart 622               HostedSource._fetchAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 839               HostedSource._getAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 1120              HostedSource.getAdvisoriesForPackageVersion
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 425               SolveReport._reportPackage
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 221               SolveReport._reportChanges
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 76                SolveReport.show
+===== asynchronous gap ===========================
+package:pub/src/entrypoint.dart 642                  Entrypoint.acquireDependencies
+===== asynchronous gap ===========================
+package:pub/src/command/get.dart 79                  GetCommand.runProtected
+===== asynchronous gap ===========================
+dart:async/future_impl.dart 96                       _AsyncCompleter.complete
+===== asynchronous gap ===========================
+package:pub/src/command.dart 197                     PubCommand.run
+===== asynchronous gap ===========================
+package:args/command_runner.dart 236                 CommandRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 265                     DartdevRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 51                      runDartdev
+===== asynchronous gap ===========================
+C:\b\s\w\ir\x\w\sdk\pkg\dartdev\bin\dartdev.dart 13  main
+Failed to decode advisories for shared_preferences_android from https://pub.dev.
+FormatException: advisoriesUpdated must be a String
+package:pub/src/source/hosted.dart 670               HostedSource._extractAdvisoryDetailsForPackage
+package:pub/src/source/hosted.dart 622               HostedSource._fetchAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 839               HostedSource._getAdvisories
+===== asynchronous gap ===========================
+package:pub/src/source/hosted.dart 1120              HostedSource.getAdvisoriesForPackageVersion
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 425               SolveReport._reportPackage
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 221               SolveReport._reportChanges
+===== asynchronous gap ===========================
+package:pub/src/solver/report.dart 76                SolveReport.show
+===== asynchronous gap ===========================
+package:pub/src/entrypoint.dart 642                  Entrypoint.acquireDependencies
+===== asynchronous gap ===========================
+package:pub/src/command/get.dart 79                  GetCommand.runProtected
+===== asynchronous gap ===========================
+dart:async/future_impl.dart 96                       _AsyncCompleter.complete
+===== asynchronous gap ===========================
+package:pub/src/command.dart 197                     PubCommand.run
+===== asynchronous gap ===========================
+package:args/command_runner.dart 236                 CommandRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 265                     DartdevRunner.runCommand
+===== asynchronous gap ===========================
+package:dartdev/dartdev.dart 51                      runDartdev
+===== asynchronous gap ===========================
+C:\b\s\w\ir\x\w\sdk\pkg\dartdev\bin\dartdev.dart 13  main
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkDebugAarMetadata'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction
+   > 6 issues were found when checking AAR metadata:
+
+       1.  Dependency ':flutter_local_notifications' requires core library desugaring to be enabled
+           for :app.
+
+           See https://developer.android.com/studio/write/java8-support.html for more
+           details.
+
+       2.  Dependency 'androidx.activity:activity-ktx:1.12.4' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.6.0.
+
+       3.  Dependency 'androidx.activity:activity:1.12.4' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.6.0.
+
+       4.  Dependency 'androidx.core:core-ktx:1.18.0' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.6.0.
+
+       5.  Dependency 'androidx.core:core:1.18.0' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.6.0.
+
+       6.  Dependency 'androidx.navigationevent:navigationevent-android:1.0.2' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.6.0.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 3s
+Error: Gradle task assembleDebug failed with exit code 1

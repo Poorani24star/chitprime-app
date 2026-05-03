@@ -1,0 +1,556 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 67.0.0 (100.0.0 available)
+  analyzer 6.4.1 (13.0.0 available)
+  badges 3.1.2 (3.2.0 available)
+  build 2.4.1 (4.0.6 available)
+  build_config 1.1.2 (1.3.0 available)
+  build_resolvers 2.4.2 (3.0.4 available)
+  build_runner 2.4.13 (2.15.0 available)
+  build_runner_core 7.3.2 (9.3.2 available)
+  built_value 8.12.5 (8.12.6 available)
+  connectivity_plus 6.1.5 (7.1.1 available)
+  dart_style 2.3.6 (3.1.9 available)
+  fl_chart 0.67.0 (1.2.0 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  flutter_local_notifications 17.2.4 (21.0.0 available)
+  flutter_local_notifications_linux 4.0.1 (8.0.0 available)
+  flutter_local_notifications_platform_interface 7.2.0 (11.0.0 available)
+  flutter_secure_storage 9.2.4 (10.0.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.0 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.0.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.0 available)
+  flutter_secure_storage_windows 3.1.2 (4.1.0 available)
+  freezed 2.5.2 (3.2.5 available)
+  freezed_annotation 2.4.4 (3.1.0 available)
+  go_router 13.2.5 (17.2.3 available)
+  google_fonts 6.3.3 (8.1.0 available)
+  hooks 1.0.2 (1.0.3 available)
+  image_picker 1.2.1 (1.2.2 available)
+  image_picker_android 0.8.13+16 (0.8.13+17 available)
+  intl 0.19.0 (0.20.2 available)
+  js 0.6.7 (0.7.2 available)
+  json_annotation 4.9.0 (4.11.0 available)
+  json_serializable 6.8.0 (6.13.2 available)
+  lints 3.0.0 (6.1.0 available)
+  local_auth 2.3.0 (3.0.1 available)
+  local_auth_android 1.0.56 (2.0.8 available)
+  local_auth_darwin 1.6.1 (2.0.3 available)
+  local_auth_windows 1.0.11 (2.0.1 available)
+  lottie 3.3.2 (3.3.3 available)
+  matcher 0.12.19 (0.12.20 available)
+  meta 1.17.0 (1.18.2 available)
+  native_toolchain_c 0.17.6 (0.18.0 available)
+  path_provider_android 2.3.0 (2.3.1 available)
+  pin_code_fields 8.0.1 (9.3.0 available)
+  shelf_web_socket 2.0.1 (3.0.0 available)
+  source_gen 1.5.0 (4.2.3 available)
+  source_helper 1.3.5 (1.3.12 available)
+  sqflite 2.4.2 (2.4.2+1 available)
+  sqflite_common 2.5.6 (2.5.6+1 available)
+  synchronized 3.4.0 (3.4.0+1 available)
+  test_api 0.7.10 (0.7.12 available)
+  timezone 0.9.4 (0.11.0 available)
+  vector_graphics 1.1.21 (1.2.0 available)
+  vector_math 2.2.0 (2.3.0 available)
+  vm_service 15.0.2 (15.2.0 available)
+  win32 5.15.0 (6.1.0 available)
+  xml 6.6.1 (7.0.1 available)
+Got dependencies!
+57 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Launching lib\main.dart on SM M356B in debug mode...
+Running Gradle task 'assembleDebug'...                          
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if "Windows_NT" == "Windows_NT" setlocal
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set DEFAULT_JVM_OPTS= 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set DIRNAME=c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android\ 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if "c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android\" == "" set DIRNAME=. 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set APP_BASE_NAME=gradlew 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set APP_HOME=c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android\ 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set JAVA_HOME=C:\Program Files\Android\Android Studio\jbr 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set JAVA_EXE=C:\Program Files\Android\Android Studio\jbr/bin/java.exe 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if exist "C:\Program Files\Android\Android Studio\jbr/bin/java.exe" goto init 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if not "Windows_NT" == "Windows_NT" goto win9xME_args 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if "@eval[2+2]" == "4" goto 4NT_args 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set CMD_LINE_ARGS= 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set _SKIP=2 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if "x-q" == "x" goto execute 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set CMD_LINE_ARGS=-q -Ptarget-platform=android-arm64 -Ptarget=c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049MmM5ZWIyMDczOQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MDUyZjMxZDExNQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4z -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>goto execute 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>set CLASSPATH=c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android\\gradle\wrapper\gradle-wrapper.jar 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>"C:\Program Files\Android\Android Studio\jbr/bin/java.exe"    "-Dorg.gradle.appname=gradlew" -classpath "c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain -q -Ptarget-platform=android-arm64 -Ptarget=c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049MmM5ZWIyMDczOQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MDUyZjMxZDExNQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4z -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if "0" == "0" goto mainEnd 
+
+c:\Chit_prime_v1-version-2\Documents\MCA_TAM\Mca_year1\sem-1\HTML\MAD_PROJ\chitprime_app\android>if "Windows_NT" == "Windows_NT" endlocal
+Running Gradle task 'assembleDebug'...                            117.9s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           7.1s
+D/FlutterJNI(18901): Beginning load of flutter...
+D/FlutterJNI(18901): flutter (null) was loaded normally!
+I/flutter (18901): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+D/FlutterRenderer(18901): Width is zero. 0,0
+D/HWUI    (18901): HWUI - treat SMPTE_170M as sRGB
+I/IDS_TAG (18901): Closing IDS observe window
+I/IDS_TAG (18901): Getting Shared Preference for android.app.Application@726889 uid = 10393
+I/IDS_TAG (18901): IDS count updated to 1 for android.app.Application@726889
+I/Choreographer(18901): Skipped 98 frames!  The application may be doing too much work on its main thread.
+I/WindowExtensionsImpl(18901): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+I/prime.chitprime(18901): Compiler allocated 5066KB to compile void android.view.ViewRootImpl.performTraversals()
+I/SV[238736495 MainActivity](18901): onWindowVisibilityChanged(0) true io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......I. 0,0-0,0} of VRI[MainActivity]@24b8e44
+D/SurfaceView(18901): 238736495 updateSurface: has no frame
+D/FlutterRenderer(18901): Width is zero. 0,0
+I/BLASTBufferQueue_Java(18901): new BLASTBufferQueue, mName= VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3585 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 android.view.Choreographer.doCallbacks:1367 android.view.Choreographer.doFrame:1292 android.view.Choreographer$FrameDisplayEventReceiver.run:1870 
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 sc.mNativeObject= 0xb400007910950310 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3590 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=6 res=0x3 s={true 0xb4000077209ccbc0} ch=true seqId=0
+I/VRI[MainActivity]@24b8e44(18901): performConfigurationChange setNightDimText nightDimLevel=0
+D/VRI[MainActivity]@24b8e44(18901): mThreadedRenderer.initialize() mSurface={isValid=true 0xb4000077209ccbc0} hwInitialized=true
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+D/SurfaceView(18901): 238736495 updateSurface: has no frame
+I/SV[238736495 MainActivity](18901): windowStopped(false) true io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+D/SurfaceView(18901): 238736495 updateSurface: has no frame
+D/VRI[MainActivity]@24b8e44(18901): reportNextDraw android.view.ViewRootImpl.performTraversals:5443 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 
+I/SurfaceView(18901): 238736495 Changes: creating=true format=true size=true visible=true alpha=false hint=false left=true top=true z=false attached=true lifecycleStrategy=false
+Syncing files to device SM M356B...                             
+I/BLASTBufferQueue_Java(18901): new BLASTBufferQueue, mName= e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0 mNativeObject= 0xb4000078309e8b30 caller= android.view.SurfaceView.createBlastSurfaceControls:1781 android.view.SurfaceView.updateSurface:1450 android.view.SurfaceView.lambda$new$0:280 android.view.SurfaceView.$r8$lambda$NfZyM_TG8F8lqzaOVZ7noREFjzU:0 android.view.SurfaceView$$ExternalSyntheticLambda1.onPreDraw:0 android.view.ViewTreeObserver.dispatchOnPreDraw:1229 android.view.ViewRootImpl.performTraversals:5448 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0 mNativeObject= 0xb4000078309e8b30 sc.mNativeObject= 0xb40000791094fb90 format= 4 caller= android.view.SurfaceView.createBlastSurfaceControls:1782 android.view.SurfaceView.updateSurface:1450 android.view.SurfaceView.lambda$new$0:280 android.view.SurfaceView.$r8$lambda$NfZyM_TG8F8lqzaOVZ7noREFjzU:0 android.view.SurfaceView$$ExternalSyntheticLambda1.onPreDraw:0 android.view.ViewTreeObserver.dispatchOnPreDraw:1229 
+I/SurfaceView(18901): 238736495 Cur surface: Surface(name=null mNativeObject=0)/@0x16121d3
+D/SurfaceComposerClient(18901): setCornerRadius ## e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0#734628 cornerRadius=0.000000
+I/SV[238736495 MainActivity](18901): pST: sr = Rect(0, 0 - 1080, 2340) sw = 1080 sh = 2340
+D/SurfaceView(18901): 238736495 performSurfaceTransaction RenderWorker position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+I/SV[238736495 MainActivity](18901): updateSurface: mVisible = true mSurface.isValid() = true
+I/SV[238736495 MainActivity](18901): updateSurface: mSurfaceCreated = false surfaceChanged = true visibleChanged = true
+I/SurfaceView(18901): 238736495 visibleChanged -- surfaceCreated
+I/SV[238736495 MainActivity](18901): surfaceCreated 1 #8 io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340}
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 3b
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 0
+E/gralloc4(18901): Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+E/gralloc4(18901): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/Gralloc4(18901): isSupported(1, 1, 59, 1, ...) failed with 5
+E/GraphicBufferAllocator(18901): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 5
+E/AHardwareBuffer(18901): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 3b
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 0
+E/gralloc4(18901): Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+E/gralloc4(18901): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/Gralloc4(18901): isSupported(1, 1, 59, 1, ...) failed with 5
+E/GraphicBufferAllocator(18901): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 5
+E/AHardwareBuffer(18901): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+I/SurfaceView(18901): 238736495 surfaceChanged -- format=4 w=1080 h=2340
+I/SV[238736495 MainActivity](18901): surfaceChanged (1080,2340) 1 #8 io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340}
+I/SurfaceView(18901): 238736495 surfaceRedrawNeeded
+V/SurfaceView(18901): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+D/VRI[MainActivity]@24b8e44(18901): Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false
+I/BLASTBufferQueue(18901): [e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0#1](f:0,a:0,s:0) onFrameAvailable the first frame is available
+I/SurfaceView(18901): 238736495 finishedDrawing
+I/InsetsSourceConsumer(18901): applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity
+I/InsetsSourceConsumer(18901): applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 sc.mNativeObject= 0xb40000791094fc50 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=7 res=0x1 s={true 0xb4000077209ccbc0} ch=false seqId=0
+I/VRI[MainActivity]@24b8e44(18901): updateBoundsLayer: t=android.view.SurfaceControl$Transaction@66bb7c5 sc=Surface(name=Bounds for - com.chitprime.chitprime/com.chitprime.chitprime.MainActivity@0)/@0x539751a frame=1
+D/VRI[MainActivity]@24b8e44(18901): reportNextDraw android.view.ViewRootImpl.performTraversals:5443 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 
+D/VRI[MainActivity]@24b8e44(18901): Setup new sync=wmsSync-VRI[MainActivity]@24b8e44#1
+I/VRI[MainActivity]@24b8e44(18901): Creating new active sync group VRI[MainActivity]@24b8e44#2
+D/VRI[MainActivity]@24b8e44(18901): Draw frame after cancel
+D/VRI[MainActivity]@24b8e44(18901): registerCallbacksForSync syncBuffer=false
+D/SurfaceView(18901): 238736495 updateSurfacePosition RenderWorker, frameNr = 1, position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+I/SV[238736495 MainActivity](18901): uSP: rtp = Rect(0, 0 - 1080, 2340) rtsw = 1080 rtsh = 2340
+I/SV[238736495 MainActivity](18901): onSSPAndSRT: pl = 0 pt = 0 sx = 1.0 sy = 1.0
+I/SV[238736495 MainActivity](18901): aOrMT: VRI[MainActivity]@24b8e44 t = android.view.SurfaceControl$Transaction@ae9c8e6 fN = 1 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:1932 android.graphics.RenderNode$CompositePositionUpdateListener.positionChanged:401 
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870967090 mBlastBufferQueue=0xb4000078309e3ae0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SurfaceView.applyOrMergeTransaction:1863 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:1932 
+D/VRI[MainActivity]@24b8e44(18901): Received frameDrawingCallback syncResult=0 frameNum=1.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787096ded0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$12.onFrameDraw:15441 android.view.ThreadedRenderer$1.onFrameDraw:718 <bottom of call stack> 
+I/VRI[MainActivity]@24b8e44(18901): Setting up sync and frameCommitCallback
+I/BLASTBufferQueue(18901): [VRI[MainActivity]@24b8e44#0](f:0,a:0,s:0) onFrameAvailable the first frame is available
+I/VRI[MainActivity]@24b8e44(18901): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true
+D/HWUI    (18901): CFMS:: SetUp Pid : 18901    Tid : 18949
+D/VRI[MainActivity]@24b8e44(18901): reportDrawFinished seqId=0
+Syncing files to device SM M356B...                                195ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on SM M356B is available at: http://127.0.0.1:59132/J2PIGpaygg4=/
+The Flutter DevTools debugger and profiler on SM M356B is available at: http://127.0.0.1:59132/J2PIGpaygg4=/devtools/?uri=ws://127.0.0.1:59132/J2PIGpaygg4=/ws
+D/WindowLayoutComponentImpl(18901): Register WindowLayoutInfoListener on Context=com.chitprime.chitprime.MainActivity@93b140d, of which baseContext=android.app.ContextImpl@3f98d72
+D/VRI[MainActivity]@24b8e44(18901): mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0xb4000077209ccbc0}
+D/InputMethodManagerUtils(18901): startInputInner - Id : 0
+I/InputMethodManager(18901): startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/InputMethodManager(18901): handleMessage: setImeVisibility visible=false
+D/InsetsController(18901): hide(ime(), fromIme=false)
+I/ImeTracker(18901): com.chitprime.chitprime:bb25c049: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/InputTransport(18901): Input channel constructed: 'ClientS', fd=177
+D/ProfileInstaller(18901): Installing profile for com.chitprime.chitprime
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+I/ImeFocusController(18901): onPreWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+I/ImeFocusController(18901): onPostWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+I/VRI[MainActivity]@24b8e44(18901): handleAppVisibility mAppVisible = true visible = false
+D/VRI[MainActivity]@24b8e44(18901): visibilityChanged oldVisibility=true newVisibility=false
+I/SV[238736495 MainActivity](18901): onWindowVisibilityChanged(8) false io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ........ 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+I/SurfaceView(18901): 238736495 Changes: creating=false format=false size=false visible=true alpha=false hint=false left=false top=false z=false attached=true lifecycleStrategy=false
+I/SurfaceView(18901): 238736495 Cur surface: Surface(name=null mNativeObject=-5476376635234278112)/@0x16121d3
+D/SurfaceComposerClient(18901): setCornerRadius ## e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0#734628 cornerRadius=0.000000
+I/SurfaceView(18901): 238736495 surfaceDestroyed
+I/SV[238736495 MainActivity](18901): surfaceDestroyed callback.size 1 #2 io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ........ 0,0-1080,2340}
+I/SV[238736495 MainActivity](18901): updateSurface: mVisible = false mSurface.isValid() = true
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+V/SurfaceView(18901): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+D/SurfaceView(18901): 1972969 windowPositionLost, frameNr = 0
+D/HWUI    (18901): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)8 dur=13 res=0x2 s={false 0x0} ch=true seqId=0
+I/SV[238736495 MainActivity](18901): windowStopped(true) false io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ........ 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/VRI[MainActivity]@24b8e44(18901): Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility
+D/VRI[MainActivity]@24b8e44(18901): Pending transaction will not be applied in sync with a draw due to view not visible
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870932890 mBlastBufferQueue=0xnull fn= 0 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl.handleSyncRequestWhenNoAsyncDraw:6733 android.view.ViewRootImpl.performTraversals:5504 android.view.ViewRootImpl.doTraversal:3924 
+D/HWUI    (18901): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@24b8e44(18901): stopped(true) old = false
+D/VRI[MainActivity]@24b8e44(18901): WindowStopped on com.chitprime.chitprime/com.chitprime.chitprime.MainActivity set to true
+D/HWUI    (18901): CacheManager::trimMemory(20)
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/InputTransport(18901): Input channel destroyed: 'ClientS', fd=177
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/BBA2    (18901): setIsFg isFg = false; delayValue 3999ms
+I/VRI[MainActivity]@24b8e44(18901): handleAppVisibility mAppVisible = false visible = true
+I/VRI[MainActivity]@24b8e44(18901): stopped(false) old = true
+D/VRI[MainActivity]@24b8e44(18901): WindowStopped on com.chitprime.chitprime/com.chitprime.chitprime.MainActivity set to false
+D/ViewRootImpl(18901): Skipping stats log for color mode
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+I/SV[238736495 MainActivity](18901): onWindowVisibilityChanged(0) false io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+I/BLASTBufferQueue_Java(18901): new BLASTBufferQueue, mName= VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3585 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 android.view.Choreographer.doCallbacks:1367 android.view.Choreographer.doFrame:1292 android.view.Choreographer$FrameDisplayEventReceiver.run:1870 
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 sc.mNativeObject= 0xb40000791094fdd0 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3590 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+W/prime.chitprime(18901): userfaultfd: MOVE ioctl seems unsupported: Try again
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=5 res=0x3 s={true 0xb4000077209c91d0} ch=true seqId=0
+D/VRI[MainActivity]@24b8e44(18901): mThreadedRenderer.initialize() mSurface={isValid=true 0xb4000077209c91d0} hwInitialized=true
+I/SurfaceView(18901): 238736495 Changes: creating=false format=false size=false visible=false alpha=false hint=false left=false top=false z=false attached=true lifecycleStrategy=false
+I/SV[238736495 MainActivity](18901): windowStopped(false) true io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+I/SurfaceView(18901): 238736495 Changes: creating=true format=false size=false visible=true alpha=false hint=false left=false top=false z=false attached=true lifecycleStrategy=false
+I/BLASTBufferQueue_Java(18901): new BLASTBufferQueue, mName= e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0 mNativeObject= 0xb4000078309e9b40 caller= android.view.SurfaceView.createBlastSurfaceControls:1781 android.view.SurfaceView.updateSurface:1450 android.view.SurfaceView.setWindowStopped:539 android.view.SurfaceView.surfaceCreated:2327 android.view.ViewRootImpl.notifySurfaceCreated:3502 android.view.ViewRootImpl.performTraversals:5286 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0 mNativeObject= 0xb4000078309e9b40 sc.mNativeObject= 0xb40000791094fc50 format= 4 caller= android.view.SurfaceView.createBlastSurfaceControls:1782 android.view.SurfaceView.updateSurface:1450 android.view.SurfaceView.setWindowStopped:539 android.view.SurfaceView.surfaceCreated:2327 android.view.ViewRootImpl.notifySurfaceCreated:3502 android.view.ViewRootImpl.performTraversals:5286 
+I/SurfaceView(18901): 238736495 Cur surface: Surface(name=null mNativeObject=0)/@0x16121d3
+D/SurfaceComposerClient(18901): setCornerRadius ## e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0#734654 cornerRadius=0.000000
+I/SV[238736495 MainActivity](18901): pST: sr = Rect(0, 0 - 1080, 2340) sw = 1080 sh = 2340
+D/SurfaceView(18901): 238736495 performSurfaceTransaction RenderWorker position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+I/SV[238736495 MainActivity](18901): updateSurface: mVisible = true mSurface.isValid() = true
+I/SV[238736495 MainActivity](18901): updateSurface: mSurfaceCreated = false surfaceChanged = true visibleChanged = true
+I/SurfaceView(18901): 238736495 visibleChanged -- surfaceCreated
+I/SV[238736495 MainActivity](18901): surfaceCreated 1 #1 io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340}
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 3b
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 0
+E/gralloc4(18901): Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+E/gralloc4(18901): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/Gralloc4(18901): isSupported(1, 1, 59, 1, ...) failed with 5
+E/GraphicBufferAllocator(18901): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 5
+E/AHardwareBuffer(18901): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 3b
+E/gralloc4(18901): ERROR: Format allocation info not found for format: 0
+E/gralloc4(18901): Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+E/gralloc4(18901): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/Gralloc4(18901): isSupported(1, 1, 59, 1, ...) failed with 5
+E/GraphicBufferAllocator(18901): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 5
+E/AHardwareBuffer(18901): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+I/SurfaceView(18901): 238736495 surfaceChanged -- format=4 w=1080 h=2340
+I/SV[238736495 MainActivity](18901): surfaceChanged (1080,2340) 1 #1 io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ......ID 0,0-1080,2340}
+I/SurfaceView(18901): 238736495 surfaceRedrawNeeded
+V/SurfaceView(18901): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+D/VRI[MainActivity]@24b8e44(18901): reportNextDraw android.view.ViewRootImpl.performTraversals:5443 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 
+D/VRI[MainActivity]@24b8e44(18901): Setup new sync=wmsSync-VRI[MainActivity]@24b8e44#4
+I/VRI[MainActivity]@24b8e44(18901): Creating new active sync group VRI[MainActivity]@24b8e44#5
+D/VRI[MainActivity]@24b8e44(18901): Start draw after previous draw not visible
+D/VRI[MainActivity]@24b8e44(18901): registerCallbacksForSync syncBuffer=false
+D/SurfaceView(18901): 238736495 updateSurfacePosition RenderWorker, frameNr = 1, position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+I/SV[238736495 MainActivity](18901): uSP: rtp = Rect(0, 0 - 1080, 2340) rtsw = 1080 rtsh = 2340
+I/SV[238736495 MainActivity](18901): onSSPAndSRT: pl = 0 pt = 0 sx = 1.0 sy = 1.0
+I/SV[238736495 MainActivity](18901): aOrMT: VRI[MainActivity]@24b8e44 t = android.view.SurfaceControl$Transaction@c953e21 fN = 1 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:1932 android.graphics.RenderNode$CompositePositionUpdateListener.positionChanged:401 
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787099c310 mBlastBufferQueue=0xb4000078309e3ae0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SurfaceView.applyOrMergeTransaction:1863 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:1932 
+D/VRI[MainActivity]@24b8e44(18901): Received frameDrawingCallback syncResult=0 frameNum=1.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870999210 mBlastBufferQueue=0xb4000078309e3ae0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$12.onFrameDraw:15441 android.view.ThreadedRenderer$1.onFrameDraw:718 <bottom of call stack> 
+I/VRI[MainActivity]@24b8e44(18901): Setting up sync and frameCommitCallback
+I/BLASTBufferQueue(18901): [VRI[MainActivity]@24b8e44#2](f:0,a:0,s:0) onFrameAvailable the first frame is available
+I/VRI[MainActivity]@24b8e44(18901): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true
+I/InsetsSourceConsumer(18901): applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity
+I/InsetsSourceConsumer(18901): applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity
+I/BLASTBufferQueue(18901): [e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0#3](f:0,a:0,s:0) onFrameAvailable the first frame is available
+D/VRI[MainActivity]@24b8e44(18901): reportDrawFinished seqId=0
+I/SurfaceView(18901): 238736495 finishedDrawing
+D/VRI[MainActivity]@24b8e44(18901): mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0xb4000077209c91d0}
+D/InputMethodManagerUtils(18901): startInputInner - Id : 0
+I/InputMethodManager(18901): startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+I/InputMethodManager(18901): handleMessage: setImeVisibility visible=false
+D/InsetsController(18901): hide(ime(), fromIme=false)
+I/ImeTracker(18901): com.chitprime.chitprime:dfc300b4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/InputTransport(18901): Input channel constructed: 'ClientS', fd=176
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@24b8e44
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+I/InputMethodManager_LC(18901): showSoftInput(View,I)
+I/ImeTracker(18901): com.chitprime.chitprime:fd21cfee: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/InputMethodManager_LC(18901): ssi(): flags=0 view=com.chitprime.chitprime reason=SHOW_SOFT_INPUT
+I/InputMethodManager_LC(18901): ssi() view is not EditText
+D/InputMethodManagerUtils(18901): startInputInner - Id : 0
+I/InputMethodManager(18901): startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+D/InsetsController(18901): show(ime(), fromIme=false)
+D/InsetsController(18901): Setting requestedVisibleTypes to -1 (was -9)
+D/InputTransport(18901): Input channel constructed: 'ClientS', fd=185
+I/InsetsController(18901): setRequestedVisibleTypes: visible=true, mask=ime, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.InsetsController.controlAnimationUnchecked:1604 android.view.InsetsController.applyAnimation:2416 android.view.InsetsController.applyAnimation:2343 android.view.InsetsController.show:1422 android.view.inputmethod.InputMethodManager.showSoftInput:2659 android.view.inputmethod.InputMethodManager.showSoftInput:2571 android.view.inputmethod.InputMethodManager.showSoftInput:2563 android.view.inputmethod.InputMethodManager.showSoftInput:2491 io.flutter.plugin.editing.TextInputPlugin.showTextInput:433 io.flutter.plugin.editing.TextInputPlugin$2.show:114 
+I/VRI[MainActivity]@24b8e44(18901): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+D/InputConnectionAdaptor(18901): The input method toggled cursor monitoring on
+I/InsetsController(18901): onStateChanged: host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3026, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 89 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(507, 0 - 573, 89), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0,8.177777777777778 a 11.73333333333333,11.73333333333333 0 1,0 0,23.46666666666667 a 11.73333333333333,11.73333333333333 0 1,0 0,-23.46666666666667 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2239)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2239)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 91) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {87f60001 mType=navigationBars mFrame=[0,2298][1080,2340] mVisible=true mFlags=SUPPRESS_SCRIM mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60004 mType=systemGestures mFrame=[0,0][84,2340] mVisible=true mFlags= mSideHint=LEFT mBoundingRects=null}, InsetsSource: {87f60005 mType=mandatorySystemGestures mFrame=[0,2250][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60006 mType=tappableElement mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {87f60024 mType=systemGestures mFrame=[996,0][1080,2340] mVisible=true mFlags= mSideHint=RIGHT mBoundingRects=null}, InsetsSource: {f3a20000 mType=statusBars mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20005 mType=mandatorySystemGestures mFrame=[0,0][1080,123] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20006 mType=tappableElement mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,0][0,0] mVisible=false mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,89] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+I/VRI[MainActivity]@24b8e44(18901): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+I/InsetsController(18901): onStateChanged: host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3026, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 89 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(507, 0 - 573, 89), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0,8.177777777777778 a 11.73333333333333,11.73333333333333 0 1,0 0,23.46666666666667 a 11.73333333333333,11.73333333333333 0 1,0 0,-23.46666666666667 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2239)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2239)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 91) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {87f60001 mType=navigationBars mFrame=[0,2298][1080,2340] mVisible=true mFlags=SUPPRESS_SCRIM mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60004 mType=systemGestures mFrame=[0,0][84,2340] mVisible=true mFlags= mSideHint=LEFT mBoundingRects=null}, InsetsSource: {87f60005 mType=mandatorySystemGestures mFrame=[0,2250][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60006 mType=tappableElement mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {87f60024 mType=systemGestures mFrame=[996,0][1080,2340] mVisible=true mFlags= mSideHint=RIGHT mBoundingRects=null}, InsetsSource: {f3a20000 mType=statusBars mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20005 mType=mandatorySystemGestures mFrame=[0,0][1080,123] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20006 mType=tappableElement mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,1332][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,89] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+I/VRI[MainActivity]@24b8e44(18901): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+I/InsetsController(18901): onStateChanged: host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3026, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 89 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(507, 0 - 573, 89), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0,8.177777777777778 a 11.73333333333333,11.73333333333333 0 1,0 0,23.46666666666667 a 11.73333333333333,11.73333333333333 0 1,0 0,-23.46666666666667 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2239)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2239)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 91) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {87f60001 mType=navigationBars mFrame=[0,2298][1080,2340] mVisible=true mFlags=SUPPRESS_SCRIM mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60004 mType=systemGestures mFrame=[0,0][84,2340] mVisible=true mFlags= mSideHint=LEFT mBoundingRects=null}, InsetsSource: {87f60005 mType=mandatorySystemGestures mFrame=[0,2250][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60006 mType=tappableElement mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {87f60024 mType=systemGestures mFrame=[996,0][1080,2340] mVisible=true mFlags= mSideHint=RIGHT mBoundingRects=null}, InsetsSource: {f3a20000 mType=statusBars mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20005 mType=mandatorySystemGestures mFrame=[0,0][1080,123] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20006 mType=tappableElement mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,1332][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,89] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+I/InsetsController(18901): controlAnimationUncheckedInner: Added types=ime, animType=0, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.InsetsController.controlAnimationUnchecked:1608 android.view.InsetsController.applyAnimation:2416 android.view.InsetsController.applyAnimation:2343 
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 sc.mNativeObject= 0xb40000791094fdd0 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=1 res=0x0 s={true 0xb4000077209c91d0} ch=false seqId=0
+W/InteractionJankMonitor(18901): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.chitprime.chitprime
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): registerCallbackForPendingTransactions
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870994a50 mBlastBufferQueue=0xb4000078309e3ae0 fn= 4 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb4000078709698d0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 4 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$10.onFrameDraw:6536 android.view.ViewRootImpl$4.onFrameDraw:2489 android.view.ThreadedRenderer$1.onFrameDraw:718 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb4000078709962d0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 5 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870993390 mBlastBufferQueue=0xb4000078309e3ae0 fn= 6 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870992ad0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 7 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870996d50 mBlastBufferQueue=0xb4000078309e3ae0 fn= 8 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870991e90 mBlastBufferQueue=0xb4000078309e3ae0 fn= 9 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870994c10 mBlastBufferQueue=0xb4000078309e3ae0 fn= 10 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870992210 mBlastBufferQueue=0xb4000078309e3ae0 fn= 11 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787097ea90 mBlastBufferQueue=0xb4000078309e3ae0 fn= 12 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870952e90 mBlastBufferQueue=0xb4000078309e3ae0 fn= 13 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb4000078709763d0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 14 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 27 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///c:/Chit_prime_v1-version-2/Documents/MCA_TAM/Mca_year1/sem-1/HTML/MAD_PROJ/chitprime_app/lib/features/auth/screens/login_screen.dart:93:16
+
+To inspect this widget in Flutter DevTools, visit:
+http://127.0.0.1:59132/J2PIGpaygg4=/devtools//#/inspector?uri=http%3A%2F%2F127.0.0.1%3A59132%2FJ2PIGpaygg4%3D%2F&inspectorRef=inspector-0
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#3c989 relayoutBoundary=up8 OVERFLOWING:
+  needs compositing
+  creator: Column ← _FormScope ← WillPopScope ← Semantics ← Form-[LabeledGlobalKey<FormState>#b0f78] ←
+    Padding ← DecoratedBox ← Container ← Expanded ← Column ← MediaQuery ← Padding ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(0.0<=w<=336.0, h=246.3)
+  size: Size(336.0, 246.3)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+I/InsetsController(18901): cancelAnimation: types=ime, animType=0, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.InsetsController.notifyFinished:2006 android.view.InsetsAnimationControlImpl.applyChangeInsets:335 android.view.InsetsController.lambda$new$3:957 
+I/ImeTracker(18901): com.chitprime.chitprime:fd21cfee: onShown
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870978350 mBlastBufferQueue=0xb4000078309e3ae0 fn= 15 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/InputConnectionAdaptor(18901): The input method toggled text monitoring on
+D/InputConnectionAdaptor(18901): The input method toggled text monitoring off
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@24b8e44
+I/ImeTracker(18901): com.chitprime.chitprime:d6c8f0f4: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/InputMethodManager_LC(18901): hsifw() - flag : 0
+I/InputMethodManager_LC(18901): hsifw() - mService.hideSoftInput
+D/InsetsController(18901): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@ef69059
+D/InsetsController(18901): Setting requestedVisibleTypes to -9 (was -1)
+I/InsetsController(18901): setRequestedVisibleTypes: visible=false, mask=ime, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.InsetsController.controlAnimationUnchecked:1604 android.view.InsetsController.applyAnimation:2416 android.view.InsetsController.applyAnimation:2343 android.view.InsetsController.hide:1540 android.view.inputmethod.InputMethodManager.hideSoftInputFromWindow:2889 android.view.inputmethod.InputMethodManager.hideSoftInputFromWindow:2812 android.view.inputmethod.InputMethodManager.hideSoftInputFromWindow:2773 io.flutter.plugin.editing.TextInputPlugin.hideTextInput:447 io.flutter.plugin.editing.TextInputPlugin.access$400:44 io.flutter.plugin.editing.TextInputPlugin$2.hide:122 
+I/InsetsController(18901): controlAnimationUncheckedInner: Added types=ime, animType=1, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.InsetsController.controlAnimationUnchecked:1608 android.view.InsetsController.applyAnimation:2416 android.view.InsetsController.applyAnimation:2343 
+D/CompatChangeReporter(18901): Compat change id reported: 395521150; UID 10393; state: ENABLED
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 sc.mNativeObject= 0xb40000791094fdd0 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=0 res=0x0 s={true 0xb4000077209c91d0} ch=false seqId=0
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): registerCallbackForPendingTransactions
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787097af10 mBlastBufferQueue=0xb4000078309e3ae0 fn= 16 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870978f90 mBlastBufferQueue=0xb4000078309e3ae0 fn= 16 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$10.onFrameDraw:6536 android.view.ViewRootImpl$4.onFrameDraw:2489 android.view.ThreadedRenderer$1.onFrameDraw:718 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870998250 mBlastBufferQueue=0xb4000078309e3ae0 fn= 17 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb4000078709993d0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 18 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787099cbd0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 19 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870997b50 mBlastBufferQueue=0xb4000078309e3ae0 fn= 20 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870998e90 mBlastBufferQueue=0xb4000078309e3ae0 fn= 21 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787099ba50 mBlastBufferQueue=0xb4000078309e3ae0 fn= 22 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787099ac50 mBlastBufferQueue=0xb4000078309e3ae0 fn= 23 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870999750 mBlastBufferQueue=0xb4000078309e3ae0 fn= 24 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870997990 mBlastBufferQueue=0xb4000078309e3ae0 fn= 25 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787099bc10 mBlastBufferQueue=0xb4000078309e3ae0 fn= 26 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870978a50 mBlastBufferQueue=0xb4000078309e3ae0 fn= 27 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870976050 mBlastBufferQueue=0xb4000078309e3ae0 fn= 28 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870976210 mBlastBufferQueue=0xb4000078309e3ae0 fn= 29 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870979d90 mBlastBufferQueue=0xb4000078309e3ae0 fn= 30 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb4000078709572d0 mBlastBufferQueue=0xb4000078309e3ae0 fn= 31 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787097bd10 mBlastBufferQueue=0xb4000078309e3ae0 fn= 32 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb40000787099a010 mBlastBufferQueue=0xb4000078309e3ae0 fn= 33 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+I/InsetsController(18901): cancelAnimation: types=ime, animType=1, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.InsetsController.notifyFinished:2006 android.view.InsetsAnimationControlImpl.applyChangeInsets:335 android.view.InsetsController.lambda$new$3:957 
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+D/FlutterJNI(18901): Sending viewport metrics to the engine.
+D/InputMethodManagerUtils(18901): startInputInner - Id : 0
+I/InputMethodManager(18901): startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870999910 mBlastBufferQueue=0xb4000078309e3ae0 fn= 34 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SyncRtSurfaceTransactionApplier.applyTransaction:100 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0:73 android.view.SyncRtSurfaceTransactionApplier.$r8$lambda$afI4fXg3U3-nBZQEDQMiNy-B06s:0 
+I/InsetsController(18901): onStateChanged: host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3026, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 89 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(507, 0 - 573, 89), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0,8.177777777777778 a 11.73333333333333,11.73333333333333 0 1,0 0,23.46666666666667 a 11.73333333333333,11.73333333333333 0 1,0 0,-23.46666666666667 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2239)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2239)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 91) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {87f60001 mType=navigationBars mFrame=[0,2298][1080,2340] mVisible=true mFlags=SUPPRESS_SCRIM mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60004 mType=systemGestures mFrame=[0,0][84,2340] mVisible=true mFlags= mSideHint=LEFT mBoundingRects=null}, InsetsSource: {87f60005 mType=mandatorySystemGestures mFrame=[0,2250][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60006 mType=tappableElement mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {87f60024 mType=systemGestures mFrame=[996,0][1080,2340] mVisible=true mFlags= mSideHint=RIGHT mBoundingRects=null}, InsetsSource: {f3a20000 mType=statusBars mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20005 mType=mandatorySystemGestures mFrame=[0,0][1080,123] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20006 mType=tappableElement mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,1332][1080,2340] mVisible=false mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,89] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+I/VRI[MainActivity]@24b8e44(18901): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+D/InputTransport(18901): Input channel constructed: 'ClientS', fd=181
+I/InsetsSourceConsumer(18901): applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity
+I/ImeTracker(18901): system_server:4de09f2a: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+I/InsetsController(18901): onStateChanged: host=com.chitprime.chitprime/com.chitprime.chitprime.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3026, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 89 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(507, 0 - 573, 89), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0,8.177777777777778 a 11.73333333333333,11.73333333333333 0 1,0 0,23.46666666666667 a 11.73333333333333,11.73333333333333 0 1,0 0,-23.46666666666667 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2239)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2239)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 91) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {87f60001 mType=navigationBars mFrame=[0,2298][1080,2340] mVisible=true mFlags=SUPPRESS_SCRIM mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60004 mType=systemGestures mFrame=[0,0][84,2340] mVisible=true mFlags= mSideHint=LEFT mBoundingRects=null}, InsetsSource: {87f60005 mType=mandatorySystemGestures mFrame=[0,2250][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {87f60006 mType=tappableElement mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {87f60024 mType=systemGestures mFrame=[996,0][1080,2340] mVisible=true mFlags= mSideHint=RIGHT mBoundingRects=null}, InsetsSource: {f3a20000 mType=statusBars mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20005 mType=mandatorySystemGestures mFrame=[0,0][1080,123] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {f3a20006 mType=tappableElement mFrame=[0,0][1080,91] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,0][0,0] mVisible=false mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,89] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+I/VRI[MainActivity]@24b8e44(18901): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@24b8e44
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@24b8e44
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+Another exception was thrown: A RenderFlex overflowed by 157 pixels on the right.
+Another exception was thrown: A RenderFlex overflowed by 154 pixels on the right.
+I/BLASTBufferQueue_Java(18901): update, w= 1080 h= 2340 mName = VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 sc.mNativeObject= 0xb40000791094fdd0 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=0 res=0x0 s={true 0xb4000077209c91d0} ch=false seqId=0
+I/VRI[MainActivity]@24b8e44(18901): updateBoundsLayer: t=android.view.SurfaceControl$Transaction@66bb7c5 sc=Surface(name=Bounds for - com.chitprime.chitprime/com.chitprime.chitprime.MainActivity@1)/@0xc63672c frame=35
+I/VRI[MainActivity]@24b8e44(18901): registerCallbackForPendingTransactions
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870967b10 mBlastBufferQueue=0xb4000078309e3ae0 fn= 35 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$10.onFrameDraw:6536 android.view.ViewRootImpl$4.onFrameDraw:2489 android.view.ThreadedRenderer$1.onFrameDraw:718 
+I/BLASTBufferQueue_Java(18901): applyPendingTransactions, mName= VRI[MainActivity]@24b8e44 mNativeObject= 0xb4000078309e3ae0 frameNumber= 35 caller= android.view.ViewRootImpl$10.lambda$onFrameDraw$0:6550 android.view.ViewRootImpl$10.$r8$lambda$9Asgene6-vG9RkigzOD8vEb0AKc:0 android.view.ViewRootImpl$10$$ExternalSyntheticLambda0.onFrameCommit:0 android.view.ThreadedRenderer$1.lambda$onFrameDraw$0:730 android.view.ThreadedRenderer$1$$ExternalSyntheticLambda0.onFrameCommit:0 <bottom of call stack> 
+Another exception was thrown: A RenderFlex overflowed by 157 pixels on the right.
+Another exception was thrown: A RenderFlex overflowed by 154 pixels on the right.
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@24b8e44
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+I/Choreographer(18901): Skipped 41 frames!  The application may be doing too much work on its main thread.
+D/WindowOnBackDispatcher(18901): onBackInvoked, callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+Another exception was thrown: A RenderFlex overflowed by 157 pixels on the right.
+Another exception was thrown: A RenderFlex overflowed by 154 pixels on the right.
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+D/WindowOnBackDispatcher(18901): onBackInvoked, callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+I/Choreographer(18901): Skipped 33 frames!  The application may be doing too much work on its main thread.
+D/WindowOnBackDispatcher(18901): onBackInvoked, callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+D/WindowOnBackDispatcher(18901): onBackInvoked, callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+D/WindowOnBackDispatcher(18901): onBackInvoked, callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+D/WindowOnBackDispatcher(18901): onBackInvoked, callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+W/WindowOnBackDispatcher(18901): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@4ac3796
+Another exception was thrown: A RenderFlex overflowed by 157 pixels on the right.
+Another exception was thrown: A RenderFlex overflowed by 154 pixels on the right.
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@24b8e44
+I/VRI[MainActivity]@24b8e44(18901): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@24b8e44
+I/ImeFocusController(18901): onPreWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+I/ImeFocusController(18901): onPostWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+I/VRI[MainActivity]@24b8e44(18901): handleAppVisibility mAppVisible = true visible = false
+D/VRI[MainActivity]@24b8e44(18901): visibilityChanged oldVisibility=true newVisibility=false
+I/SV[238736495 MainActivity](18901): onWindowVisibilityChanged(8) false io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ........ 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+I/SurfaceView(18901): 238736495 Changes: creating=false format=false size=false visible=true alpha=false hint=false left=false top=false z=false attached=true lifecycleStrategy=false
+I/SurfaceView(18901): 238736495 Cur surface: Surface(name=null mNativeObject=-5476376635234194064)/@0x16121d3
+D/SurfaceComposerClient(18901): setCornerRadius ## e3ad46f SurfaceView[com.chitprime.chitprime/com.chitprime.chitprime.MainActivity]@0#734654 cornerRadius=0.000000
+I/SurfaceView(18901): 238736495 surfaceDestroyed
+I/SV[238736495 MainActivity](18901): surfaceDestroyed callback.size 1 #2 io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ........ 0,0-1080,2340}
+I/SV[238736495 MainActivity](18901): updateSurface: mVisible = false mSurface.isValid() = true
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+V/SurfaceView(18901): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+D/SurfaceView(18901): 145027932 windowPositionLost, frameNr = 0
+D/HWUI    (18901): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@24b8e44(18901): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)8 dur=47 res=0x2 s={false 0x0} ch=true seqId=0
+I/SV[238736495 MainActivity](18901): windowStopped(true) false io.flutter.embedding.android.FlutterSurfaceView{e3ad46f V.E...... ........ 0,0-1080,2340} of VRI[MainActivity]@24b8e44
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/VRI[MainActivity]@24b8e44(18901): Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility
+D/VRI[MainActivity]@24b8e44(18901): Pending transaction will not be applied in sync with a draw due to view not visible
+I/VRI[MainActivity]@24b8e44(18901): mWNT: t=0xb400007870932890 mBlastBufferQueue=0xnull fn= 0 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl.handleSyncRequestWhenNoAsyncDraw:6733 android.view.ViewRootImpl.performTraversals:5504 android.view.ViewRootImpl.doTraversal:3924 
+D/HWUI    (18901): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@24b8e44(18901): stopped(true) old = false
+D/VRI[MainActivity]@24b8e44(18901): WindowStopped on com.chitprime.chitprime/com.chitprime.chitprime.MainActivity set to true
+D/HWUI    (18901): CacheManager::trimMemory(20)
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/SV[238736495 MainActivity](18901): updateSurface: surface is not valid
+I/SV[238736495 MainActivity](18901): releaseSurfaces: viewRoot = VRI[MainActivity]@24b8e44
+D/VRI[MainActivity]@24b8e44(18901): applyTransactionOnDraw applyImmediately
+D/BBA2    (18901): setIsFg isFg = false; delayValue 3999ms
+D/InputTransport(18901): Input channel destroyed: 'ClientS', fd=176
+Lost connection to device.
